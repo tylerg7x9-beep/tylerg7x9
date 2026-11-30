@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Dify case study by Weize Gao. A three-day cultural itinerary for Hong Kong uses weather, museum information, a daily budget and the traveller’s preferred pace.">
+  <title>Three Days in Hong Kong — Weize Gao</title>
+  <link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="hong-kong-planner.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="container topbar">
+  <a href="./" class="brand" aria-label="Weize Gao home"><span class="monogram" aria-hidden="true">wg.</span>Weize Gao</a>
+  <nav class="nav" aria-label="Main navigation"><a href="./#about">About</a><a href="./#works">Work</a><a href="./#journey">Journey</a></nav>
+</header>
+<main class="container hk-project" id="main">
+  <header class="trip-lead">
+    <div><p class="eyebrow">Individual project · Dify</p><h1>Three days in <em>Hong Kong.</em></h1>
+      <p>I built an eight-step workflow to plan a cultural trip around a traveller’s budget, the weather and how far they want to walk.</p>
+      <a class="profile-link" href="sample-itinerary.pdf">Read the sample itinerary</a>
+    </div>
+    <div class="trip-brief">
+      <p class="eyebrow">The test trip</p><h2 lang="zh-Hant">香港三日遊</h2>
+      <dl><dt>Dates</dt><dd>24–26 November 2026</dd><dt>Daily budget</dt><dd>HK$500 per person</dd><dt>Preferences</dt><dd>Vegetarian meals, short walks and time to rest</dd></dl>
+    </div>
+  </header>
+  <section class="trip-method"><h2>Inside the workflow</h2>
+    <p>After validating the dates and budget, the planner fetches Open-Meteo forecasts and official Hong Kong museum information in parallel. One model drafts the itinerary. A second checks venue choices, breaks and spending against the retrieved information.</p>
+    <figure><a href="workflow.png" aria-label="Open the full-size Dify workflow diagram"><img src="workflow.png" alt="Eight Dify nodes, from travel preferences through parallel weather and venue checks to the revised itinerary."></a><figcaption>The eight-node workflow from my project report. Select the diagram to enlarge it. <a class="text-link" href="workflow-report.pdf">Read the workflow report (PDF)</a></figcaption></figure>
+  </section>
+  <section class="trip-sample"><h2>What changed the plan?</h2><p>The forecast retrieved for Tuesday put the chance of rain at 93%. The planner put both main visits indoors and left the waterfront walk optional.</p>
+    <div class="trip-days">
+      <article><p>24 Nov · Tsim Sha Tsui</p><h3>Rainy-day museums</h3><p>Museum of Art in the morning, a long lunch break, then the Science Museum.</p></article>
+      <article><p>25 Nov · Tsim Sha Tsui</p><h3>Time to slow down</h3><p>The Museum of History followed by a flexible afternoon nearby to keep walking short.</p></article>
+      <article><p>26 Nov · Central</p><h3>Tea ware and the park</h3><p>Flagstaff House Museum of Tea Ware, with a choice between a short park walk and a sheltered café.</p></article>
+    </div>
+  </section>
+  <footer class="trip-notes"><h2>My contribution</h2><p>I built and tested the Dify workflow. Early runs suggested closed museums and restaurants without supporting sources, so I switched to the official visitor guide and filtered each day’s venue choices. Codex helped with implementation, prompt revisions and documentation. Dify generated the sample itinerary.</p><a class="text-link" href="./#hong-kong-planner">Back to selected work</a></footer>
+</main></body></html>

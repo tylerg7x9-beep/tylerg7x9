@@ -1,0 +1,21 @@
+.hk-project {--green:#15534a}
+.trip-lead {display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:7%;padding:clamp(34px,5.5vw,82px) 0}
+.trip-lead h1 {font-size:clamp(3rem,6.75vw,6.25rem);margin:18px 0 24px}
+.trip-lead h1 em {white-space:nowrap}
+.hk-project h2 {font:400 clamp(1.85rem,3vw,2.85rem)/1.1 var(--serif);letter-spacing:-.04em}
+.hk-project .eyebrow {color:var(--green)}
+.trip-lead p:not(.eyebrow),.trip-notes p,.trip-method>p,.trip-sample>p {max-width:72ch}
+.trip-brief {background:#def0e5;border-left:6px solid #de804d;padding:clamp(20px,3vw,42px);color:#153e39}
+.trip-brief dl {display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;margin-bottom:0}
+.trip-brief dt {font-weight:600}.trip-brief dd {margin:0}
+.trip-method,.trip-sample,.trip-notes {border-top:1px solid var(--line);padding:30px 0}
+.trip-method>p,.trip-sample>p,.trip-notes p {margin:14px 0}
+.trip-method figure {margin:24px 0 0;text-align:center;background:#fff;padding:2vw}
+.trip-method figure img {height:auto;max-height:330px;object-fit:contain}
+.trip-method figcaption {color:var(--muted);font-size:.9rem;margin-top:12px}
+.trip-days {display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:22px}
+.trip-days article {border-top:2px solid var(--green);padding-top:12px}
+.trip-days article p:first-child {color:var(--green);font-size:.9rem}
+.trip-days h3 {margin:8px 0}
+.trip-notes {padding-bottom:44px}
+@media(max-width:740px){.trip-lead,.trip-days {grid-template-columns:1fr;gap:22px}.trip-method figure {margin-inline:0}}
